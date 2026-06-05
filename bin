@@ -1,0 +1,34 @@
+ room_no_Button.setText("Add Room");
+        room_no_Button.setBounds(50, 20,200,100);
+        room_no_Button.setFocusable(false);
+        room_no_Button.setFont(new Font("ROBOTO",Font.BOLD,20));
+        room_no_Button.setBorder(BorderFactory.createBevelBorder(BevelBorder.RAISED));
+        room_no_Button.setFocusable(false);
+        //room_no_Button.setBackground();
+        room_no_Button.addActionListener(this);
+
+
+       
+
+    public void actionPerformed(ActionEvent e) 
+    {
+        if(e.getSource()==add_Button)
+        {
+            frame.dispose();
+            new Room_Data();
+        }
+
+    }
+
+    public void actionPerformed(ActionEvent e) 
+    {
+        if(e.getSource()==add_Button)
+        {
+            frame.dispose();
+            new Enter_Room_Data();
+        }
+
+    }
+
+    DefaultTableModel tableModel = (DefaultTableModel) table.getModel(); // Get your table model
+displayDataInTable(tableModel);
